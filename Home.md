@@ -10,7 +10,7 @@
 > In case of problems using a Linux Live Distro might help to get your card formatted properly.
 
 > [!IMPORTANT]
-> Ensure that you have installed the matching [firmware](https://github.com/Bjoern70/SV04-IDEX-3D-Printer-Mainboard-Source-code/releases)!
+> Ensure that you have installed the matching [firmware!](https://github.com/Bjoern70/SV04-IDEX-3D-Printer-Mainboard-Source-code/releases)
 
 ### More information can be [found here.](https://github.com/Bjoern70/SV04-IDEX-3D-Printer-Mainboard-Source-code/wiki)
 
